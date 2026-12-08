@@ -1,0 +1,8 @@
+[project]
+name = "sec19-distill-accuracy-compute"
+version = "0.1.0"
+description = "Lightweight category service trading agreement against serialized bytes"
+requires-python = ">=3.9"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
